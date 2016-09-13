@@ -7,13 +7,15 @@ Submit bug issues in the source code
 ###Please provide the following info for us to help fix bugs:
 
 * Android device type you are using (Like Nexus 5, Samsung Galaxy Tab 4 WIFI, etc)
-* Android Studio or Eclipse version you are using (Like Android Studio 1.3.2, Eclipse 3.6, etc)
+* DJI Product you are using (Like Phantom 4, Inspire 1, M100, OSMO, etc)
+* Android Studio version you are using (Like Android Studio 2.1.1, etc)
 * Android system version you are using (Like Android 6.0, Android 5.1.1, etc)
 * Submit crash issues in the source code
 
 ###Please provide the following info for us to help fix crash issues:
 
 * Crash logs(If you can find it, it would be very helpful)
+* DJI Product you are using (Like Phantom 4, Inspire 1, M100, OSMO, etc)
 * Android device type you are using (Like Nexus 5, Samsung Galaxy Tab 4 WIFI, etc)
-* Android Studio or Eclipse version you are using (Like Android Studio 1.3.2, Eclipse 3.6, etc)
+* Android Studio version you are using (Like Android Studio 2.1.1, etc)
 * Android system version you are using (Like Android 6.0, Android 5.1.1, etc)
