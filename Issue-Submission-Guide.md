@@ -11,6 +11,7 @@ Submit bug issues in the source code
 * Android Studio version you are using (Like Android Studio 2.1.1, etc)
 * Android system version you are using (Like Android 6.0, Android 5.1.1, etc)
 * Submit crash issues in the source code
+* DJI SDK version you are using (v3.3, etc)
 
 ###Please provide the following info for us to help fix crash issues:
 
@@ -19,3 +20,4 @@ Submit bug issues in the source code
 * Android device type you are using (Like Nexus 5, Samsung Galaxy Tab 4 WIFI, etc)
 * Android Studio version you are using (Like Android Studio 2.1.1, etc)
 * Android system version you are using (Like Android 6.0, Android 5.1.1, etc)
+* DJI SDK version you are using (v3.3, etc)
